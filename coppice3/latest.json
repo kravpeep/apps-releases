@@ -1,6 +1,6 @@
 {
   "version": "0.1.1+2",
-  "notes": "0.1.1\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+  "notes": "Finance and Vault update.\n\n- Finance opens on an overview: Left to spend this month, Net worth, the month's income and spending, upcoming payments, budgets, recent transactions and accounts\n- Finance settings (gear on the overview): monthly spending limit, accounts and a category manager\n- Categories: subcategories, drag to reorder, move between categories, merge, colour palette and icon picker; icons show in transactions\n- Vault: an icon for every entry: one from the set, a letter or emoji, or your own picture\n- Vault: photo albums with encrypted photos, covers, a gallery and a full-screen viewer\n- Vault: pictures on any entry, filters by kind; Terra import keeps icons and photos",
   "windows": {
     "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.1/Coppice3Setup-0.1.1.exe",
     "sha256": "b47afceda9f8005b6ba6f4accd4a3239dadd316be069c606feb8a649a45c5f2e"
