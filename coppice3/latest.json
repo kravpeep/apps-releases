@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0+1",
+  "notes": "First trial build of Coppice 3.\n\n- Today: tasks, events and payments of the day\n- Tasks: quick add with dates in English or Russian, lists, subtasks, repeats, reminders\n- Calendar: day, week and month, repeating events\n- Notes: folders, pinning, tags, checklists\n- Finance: accounts, categories, transactions, budgets, recurring payments, portfolio\n- Vault: passwords, 2FA codes, cards, documents with files, generator, password health, import from Terra\n- Everything is encrypted on the device and synced through your own OneDrive app folder",
+  "windows": {
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.0/Coppice3Setup-0.1.0.exe",
+    "sha256": "6db4613ad25ecce8bdefa1538fa0040665c992bcd0225478a3d5913864f43971"
+  },
+  "android": {
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.0/coppice3-0.1.0.apk",
+    "sha256": "2b26d644cc0fb997d818ce7807673b3b4cd5f7bccc949020b2d6542015e0b6a8"
+  }
+}
