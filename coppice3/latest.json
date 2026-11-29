@@ -1,12 +1,12 @@
 {
-  "version": "0.1.4+5",
-  "notes": "Coppice: new name and icon, debts, investments, and a new entry screen.\n\n- The app is now just \"Coppice\" with the Coppice 2 icon; on Windows it remembers the window size and position\n- New transaction screen like in Coppice 2: Expense / Income / Transfer / Debt, category tiles, calculator keypad, date, note and repeat\n- Activity: Month, Year or All time; with an account chosen, In and Out include transfers; click a transaction to see it on the right with Edit and Delete\n- Debts like in Coppice 2: who owes you and whom you owe, history, settle a debt in one tap; debts are not counted as spending or income\n- Accounts are grouped in Wallet: In use, Savings, Investments, Loans and Not in use\n- Investments: contributed, value, profit, a chart and value history; price changes show only on this tab\n- Coppice 2 import brings debts over and keeps what you changed in Coppice 3 when you import again\n- Fixes: old transactions of archived accounts open again; long Activity lists no longer freeze",
+  "version": "0.1.5+6",
+  "notes": "Selective import from Coppice 2 and account icons.\n\n- Import from Coppice 2 lets you choose: import, skip or merge each account into another one of the same currency, start from a date (older transactions go into starting balances), import only the categories in use or none, and replace the previous import\n- Accounts can have their own icon, colour or picture\n- The Undo bar after deleting something closes by itself",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.4/Coppice3Setup-0.1.4.exe",
-    "sha256": "a0ee4c28cf35076f5f336aae744aca19c3d60c3b2dafae316dcb66f1fad4428d"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.5/Coppice3Setup-0.1.5.exe",
+    "sha256": "07d6e1c346593f839e8505fa628d7bce86bed27390c83531f16630a1980fbc0d"
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.4/coppice3-0.1.4.apk",
-    "sha256": "1ad6e5132bcf4e80efed99ddcbf6b55703e074dd867a4ed49404d3f8b81ddfc5"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.5/coppice3-0.1.5.apk",
+    "sha256": "25cd365782458d2b7b17cf9d8aa7fb033952a79f651accf1d89ef80bf17deefa"
   }
 }
