@@ -1,12 +1,12 @@
 {
-  "version": "0.1.8+9",
-  "notes": "One look, sections and more.\n\n- New look across the app, after Terra: Golos Text and Source Serif 4, a warm paper palette, sunset icons, the same headers, lists and cards in every section\n- Vault: Terra-style cards with a form behind the pencil, folders per section, people with names, phones, messengers and birthdays, right-click menu, optional unlock without the master password on this device\n- Notes: tables with formulas and templates (work hours, trip budget, shopping list), formatting (bold, italic, headings, lists, links)\n- Finance: subcategories in place, receipt photos, automatic recurring payments, CSV of what Activity shows, balances from transactions only; spending only from accounts in use, savings move by transfer\n- Calendar: drag events and tasks to another day\n- Ctrl N, Ctrl F and Esc in every section",
+  "version": "0.1.9+10",
+  "notes": "One look, part two.\n\n- Finance in four sections: Overview (with Insights), Activity, Wallet, Plan; on the phone they are tabs at the top\n- Notes on the phone bar\n- Flat cards, one main button per screen, small icon buttons for the rest, quiet ⓘ hints instead of long text\n- Right-click (long-press on the phone) menus for tasks, notes and transactions, like the vault: mark done, due tomorrow, move, duplicate, repeat today, delete with undo\n- Empty screens show one clear button\n- Calendar: birthdays of people from the vault, on Today too, with a reminder the evening before and in the morning; they stay after the vault locks (only name and date are copied, can be turned off under Show)",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.8/Coppice3Setup-0.1.8.exe",
-    "sha256": "51cda2461adf0201c95bf15fd4350832bbb67bdf0edd1c2cd2115dd1f10fa3a2"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.9/Coppice3Setup-0.1.9.exe",
+    "sha256": "ca74ea490a0154fdd3676ce69121f28c0f71947f6a33de2b1553a77b828d9c7f"
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.8/coppice3-0.1.8.apk",
-    "sha256": "5ea403f7c4485f3e1d22fc03381bd653cb7604f7278684dd48c0231fe0c76563"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.9/coppice3-0.1.9.apk",
+    "sha256": "9136fe839c44a94b49230412a315f405a45dbdd5db1b1fcef91108f744a2f4b6"
   }
 }
