@@ -1,12 +1,12 @@
 {
-  "version": "0.1.9+10",
-  "notes": "One look, part two.\n\n- Finance in four sections: Overview (with Insights), Activity, Wallet, Plan; on the phone they are tabs at the top\n- Notes on the phone bar\n- Flat cards, one main button per screen, small icon buttons for the rest, quiet ⓘ hints instead of long text\n- Right-click (long-press on the phone) menus for tasks, notes and transactions, like the vault: mark done, due tomorrow, move, duplicate, repeat today, delete with undo\n- Empty screens show one clear button\n- Calendar: birthdays of people from the vault, on Today too, with a reminder the evening before and in the morning; they stay after the vault locks (only name and date are copied, can be turned off under Show)",
+  "version": "0.1.10+11",
+  "notes": "Habits, month report, savings goals, the vault with the PIN, net worth in one currency and security fixes.\n\n- Tasks › Habits: tick a habit each day, see the streak and the last two weeks; every day or chosen weekdays; today's habits show on Today\n- Finance › Insights: spending and income compared with last month (the same days while the month runs), what changed by category, top payees that open their transactions\n- Finance › Plan › Goals: how much to save, on which account and by when; the card says how much to put aside each month; goals also show on the overview\n- Finance: net worth is one number in your main currency; choose the main currency and see exchange rates in Finance settings (National Bank of Poland, updated daily, or your own)\n- Vault: the same copy button on every field, a phone field for logins, and a button that opens the website in the browser\n- Settings › Open the vault with the PIN: on this device the vault asks for the PIN instead of the master password\n- 3 wrong PINs in a row and only the master password works; after it the PIN works again (it is no longer erased)\n- Settings › Lock the vault when you leave it: turn off to keep the vault open while you use other sections\n\nSecurity\n- A locked section no longer keeps its data in memory\n- Copied passwords stay out of the Windows clipboard history (Win+V) and the cloud clipboard; on Android they are marked as sensitive\n- The recovery key is cleared from the clipboard too\n- The PIN can be 6, 8 or 10 digits\n- The remembered vault password is sealed by the PIN, not by the everyday key\n- Updates download into a fresh random folder\n- CSV export and saved copies of vault files warn that they are not encrypted",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.9/Coppice3Setup-0.1.9.exe",
-    "sha256": "ca74ea490a0154fdd3676ce69121f28c0f71947f6a33de2b1553a77b828d9c7f"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.10/Coppice3Setup-0.1.10.exe",
+    "sha256": "b52a073197af283c40bb6772481fec166dc8b3439749684c1b0fbfb34fc4a979"
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.9/coppice3-0.1.9.apk",
-    "sha256": "9136fe839c44a94b49230412a315f405a45dbdd5db1b1fcef91108f744a2f4b6"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.10/coppice3-0.1.10.apk",
+    "sha256": "3ef25ed81855cf056f44042327a8bda64fb53367d69729465d590a9e7ef9b155"
   }
 }
