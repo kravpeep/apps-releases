@@ -1,12 +1,12 @@
 {
-  "version": "0.1.11+12",
-  "notes": "Photos in notes, documents that open in the app, tax on investments and a softer look.\n\n- Notes: add photos to a note; they are encrypted like everything else\n- Photos: one viewer for Notes, Vault and receipts, with zoom, paging, download and delete\n- Windows: press Ctrl V to add a picture from the clipboard to a note, a vault entry or a receipt\n- New vault entries and new transactions can take pictures before you save them\n- Vault: PDF and text files open inside the app, without saving a copy to disk; files are shown as tiles\n- Finance › Wallet › Investments: the tax you paid and the profit after tax; choose which category counts as investing tax\n- Design: soft shadows, a blurred background behind every window, cards that lift under the mouse, smooth transitions\n- Finance overview: amounts no longer break before the currency",
+  "version": "0.1.12+13",
+  "notes": "Notes that link to each other, full Markdown, a daily note and templates.\n\n- Notes: link notes with [[Title]]; suggestions appear while you type, a missing note is created on tap, and renaming a note updates its links\n- Notes: “Linked from” under a note shows which notes mention it\n- Notes: full Markdown with headings, quotes, code, tables, strikethrough, highlight and links\n- Notes: pictures stand inside the text, where you put them\n- Notes: tags in the side menu, and next to the folders on the phone\n- Notes: today’s note in one tap, kept in the Journal folder\n- Notes: templates for a meeting, a project and a book, or make your own from any note\n- Notes: export one note or all of them as Markdown files (not encrypted)\n- Today on the computer: a card with the payments of the next two weeks\n- Esc while typing no longer closes the open item",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.11/Coppice3Setup-0.1.11.exe",
-    "sha256": "d964fbbe3f62e5178e64a9cc38bf663ffd5b06295834de25baf8a5621e41cf0b"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.12/Coppice3Setup-0.1.12.exe",
+    "sha256": "2ad979cfe21a15c2abb7a11b0efa0c4037ee96c09761a0d3201ba9ec319a77b9"
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.11/coppice3-0.1.11.apk",
-    "sha256": "d3edfbe60feac1367fdc24b28974b596510ee0cf2502b080fabffe85954f0820"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.12/coppice3-0.1.12.apk",
+    "sha256": "2d9158aa4fe0f806968bf487f4dd31b205ef10202a168a865c26d754cc28cbc2"
   }
 }
