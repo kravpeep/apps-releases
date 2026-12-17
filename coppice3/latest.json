@@ -1,12 +1,12 @@
 {
-  "version": "0.1.12+13",
-  "notes": "Notes that link to each other, full Markdown, a daily note and templates.\n\n- Notes: link notes with [[Title]]; suggestions appear while you type, a missing note is created on tap, and renaming a note updates its links\n- Notes: “Linked from” under a note shows which notes mention it\n- Notes: full Markdown with headings, quotes, code, tables, strikethrough, highlight and links\n- Notes: pictures stand inside the text, where you put them\n- Notes: tags in the side menu, and next to the folders on the phone\n- Notes: today’s note in one tap, kept in the Journal folder\n- Notes: templates for a meeting, a project and a book, or make your own from any note\n- Notes: export one note or all of them as Markdown files (not encrypted)\n- Today on the computer: a card with the payments of the next two weeks\n- Esc while typing no longer closes the open item",
+  "version": "0.1.13+14",
+  "notes": "A new look, one sign-in for everything, and notes in a folder tree.\n\n- New look: system font, calm greys with one accent, flat cards, in light and dark\n- One sign-in: the PIN or the master password opens the whole app, the vault included; the vault locks together with the app\n- After updating, sign in once with the master password, then the PIN opens the vault too\n- Notes: a folder tree with the notes inside, like a file explorer; folders inside folders\n- Notes: drag a note or a folder onto another folder to move it (on the computer), or use “Move to folder…”\n- Notes: switch between the folder tree and the list of cards",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.12/Coppice3Setup-0.1.12.exe",
-    "sha256": "2ad979cfe21a15c2abb7a11b0efa0c4037ee96c09761a0d3201ba9ec319a77b9"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.13/Coppice3Setup-0.1.13.exe",
+    "sha256": "27c588024ee3b81bfb2387ae16c012695042b20caf0b13a52f32e24daf42473b"
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.12/coppice3-0.1.12.apk",
-    "sha256": "2d9158aa4fe0f806968bf487f4dd31b205ef10202a168a865c26d754cc28cbc2"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.13/coppice3-0.1.13.apk",
+    "sha256": "14dcd56e4771fcd54e3b0e8c08bf9286a5f06872906bc2f6ea99cebfba407f56"
   }
 }
