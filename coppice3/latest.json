@@ -1,12 +1,14 @@
 {
-  "version": "0.1.13+14",
-  "notes": "A new look, one sign-in for everything, and notes in a folder tree.\n\n- New look: system font, calm greys with one accent, flat cards, in light and dark\n- One sign-in: the PIN or the master password opens the whole app, the vault included; the vault locks together with the app\n- After updating, sign in once with the master password, then the PIN opens the vault too\n- Notes: a folder tree with the notes inside, like a file explorer; folders inside folders\n- Notes: drag a note or a folder onto another folder to move it (on the computer), or use “Move to folder…”\n- Notes: switch between the folder tree and the list of cards",
+  "version": "0.1.14+15",
+  "notes": "- Activity: each day's transactions are in their own card, with the day's total on the right.\n- Wallet: group totals are in your main currency; accounts in another currency show the amount in it too.\n- Updates are signed: the app installs only updates signed by Coppice.\n- On a PC with a security chip (TPM) the PIN is guarded by the chip, so it can't be guessed from copied files. An existing PIN moves into the chip the next time you unlock with it.\n- Lists and menus are a little denser.",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.13/Coppice3Setup-0.1.13.exe",
-    "sha256": "27c588024ee3b81bfb2387ae16c012695042b20caf0b13a52f32e24daf42473b"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.14/Coppice3Setup-0.1.14.exe",
+    "sha256": "cc2b9a2c7780d7b4c07d47293fe3697e692073e1b270b6b4d3d2440ecd497377",
+    "sig": "PkgNpzBkhQOlVSZn6azPrnwBnNkrNXJajfYGEYprlizDA5lqj+RADrSyj0Tm7Uvg8O508p+u/T8MHDqbghcZAg=="
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.13/coppice3-0.1.13.apk",
-    "sha256": "14dcd56e4771fcd54e3b0e8c08bf9286a5f06872906bc2f6ea99cebfba407f56"
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.14/coppice3-0.1.14.apk",
+    "sha256": "f016faab8354233ab9d204a3831b83e1dc7d73418092d7c88d0f480042d2678e",
+    "sig": "Oh7h+qdkqMa3fLBkX6qaY3Dzcvn/XQFYuSfK103zIn/9QgPMEKz+I37ubwJT2O0vGUAAbJBPe3qCucCyoD+BDA=="
   }
 }
