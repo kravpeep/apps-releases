@@ -1,14 +1,14 @@
 {
-  "version": "0.1.14+15",
-  "notes": "- Activity: each day's transactions are in their own card, with the day's total on the right.\n- Wallet: group totals are in your main currency; accounts in another currency show the amount in it too.\n- Updates are signed: the app installs only updates signed by Coppice.\n- On a PC with a security chip (TPM) the PIN is guarded by the chip, so it can't be guessed from copied files. An existing PIN moves into the chip the next time you unlock with it.\n- Lists and menus are a little denser.",
+  "version": "0.1.15+16",
+  "notes": "Files: a new section for everyday documents and scans.\n\n- Files: folders inside folders, a list or tiles with previews, photos, PDF and text open in the app\n- Files: rename, move (drag on the computer, or “Move to…”), pin, download, search by name, also through Ctrl K\n- On the phone, Files opens from Today\n- Vault: a new menu with Create, Pinned, Folders and Recents; favourites are now pinned entries\n- Notes: attach any files, not only photos\n- Photos added on the phone keep their full quality\n- Windows: the app no longer needs the Visual C++ runtime to be installed\n- Two changes made at the same moment no longer overwrite each other",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.14/Coppice3Setup-0.1.14.exe",
-    "sha256": "cc2b9a2c7780d7b4c07d47293fe3697e692073e1b270b6b4d3d2440ecd497377",
-    "sig": "PkgNpzBkhQOlVSZn6azPrnwBnNkrNXJajfYGEYprlizDA5lqj+RADrSyj0Tm7Uvg8O508p+u/T8MHDqbghcZAg=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.15/Coppice3Setup-0.1.15.exe",
+    "sha256": "2edbb9279c48ea6900d947196620842b9c50813a9dc3b533b9440501b2907cf2",
+    "sig": "aLoQUJHnl8rbH9rI02MoFPwqdwepBCHy0ape60Bv759svLVxnw7oo3SevwyWxUs/RwHy2Be4vHed1+h4yWaCDA=="
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.14/coppice3-0.1.14.apk",
-    "sha256": "f016faab8354233ab9d204a3831b83e1dc7d73418092d7c88d0f480042d2678e",
-    "sig": "Oh7h+qdkqMa3fLBkX6qaY3Dzcvn/XQFYuSfK103zIn/9QgPMEKz+I37ubwJT2O0vGUAAbJBPe3qCucCyoD+BDA=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.15/coppice3-0.1.15.apk",
+    "sha256": "f6aaa1bb7aa8356762b963c002e34c80b38f3391a6aa33ccda388e7b0f356254",
+    "sig": "4nGzqn86rWrb5YdTzZMrdsA4YvFfYUH/4Im4QpM0Uyn7UoX0sRX0EU9bbswl9bXH+7WhpgSMCSjoVJsHmyKDBA=="
   }
 }
