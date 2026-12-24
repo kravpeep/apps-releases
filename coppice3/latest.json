@@ -1,14 +1,14 @@
 {
-  "version": "0.1.16+17",
-  "notes": "Files: drag and drop from Windows, photos with the phone camera.\n\n- Windows: drag files and whole folders from Explorer into Files, onto the open folder or any other one\n- Phone: take a photo straight into the open folder\n- Mouse back and forward buttons move through the folders you visited; back also closes an open file\n- Windows: the open vault is hidden from screenshots and screen recording again",
+  "version": "0.1.17+18",
+  "notes": "Words: 1000 common English words to learn, with voice.\n\n- A card on Today, on the PC and the phone: the word, then its translation, an example and the sound\n- Again, Good and Easy decide when the word comes back; ten new words a day, 5 to 30 in the settings\n- Words section: progress, days in a row, search in English and Russian, your own words\n- The sound works offline. Voice: elevenlabs.io; your own words use the voice of the device",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.16/Coppice3Setup-0.1.16.exe",
-    "sha256": "db064094f8f2ca2b2aa492f578eab079d22c9b37d465bd4bf46ba09295a1b063",
-    "sig": "QncZJyyxkFt8A9/FniBFxsjcjvwQxTyXJqAugXSevjCWP56/nwsBBqHWfG40Pgr9qoBCQEqS5SgVpLwu5qjcBA=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.17/Coppice3Setup-0.1.17.exe",
+    "sha256": "dd28d042d6cac0af84b0c5b2ff90982b66ef1d1c989a37c3cf9936ad5fab50c1",
+    "sig": "E+AQmooI1xtUg/QEhxgOmuS/nsMy96nOLQzeG7cz1VZT94+kn3nVQ9iBlGZufY8NyG1c0MUPF9YaE1ygiAPLAw=="
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.16/coppice3-0.1.16.apk",
-    "sha256": "eb9d142bf5833a1a3699abe283b36e9ae711de826fd52400101d274e4481efb6",
-    "sig": "quSEpV21ieOaT6eP5QDiX3yRsp7si18j0k6OyfzM2Y8rmRv5VSD2mo9sjZ+XrIBTr+ZrWARJ09VExNvx9lcoBQ=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.17/coppice3-0.1.17.apk",
+    "sha256": "082df97f9e5a2e4ce2ff6e9e88a93166decd37417973e8d5f078733151130616",
+    "sig": "KOQ47sqF9gJvu9+8gvAFG/VFOVrqU5Ga5tU7/1D7BNlyEYD9WILnPxtIvHbd33f4GCw8WQIEqvtKbdrAD7LHAw=="
   }
 }
