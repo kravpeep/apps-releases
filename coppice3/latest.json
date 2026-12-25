@@ -1,14 +1,14 @@
 {
-  "version": "0.1.19+20",
-  "notes": "Backup, trash and faster sign-in. Update all your devices: older versions do not know about the trash.\n\n- Backup: all sections in one encrypted file, and restore from it\n- Recently deleted: everything stays for 30 days and can be brought back\n- Unlock with Windows Hello or a fingerprint (Android 11+), next to the PIN\n- Notifications open their task or event; \"Done\" and \"In an hour\" buttons\n- Daily reminders for words and habits\n- Phone: Files and Words are higher on Today, choose your own bottom menu, one row of tabs in Finance\n- Android: a home screen widget and icon shortcuts for an expense, a task and a note\n- Words: listening and typing modes\n- Updates are checked once a day\n- Sync: fixed edits that could be lost or not sent while syncing",
+  "version": "0.1.20+21",
+  "notes": "Links between records, and Android updates without uninstalling. Update all your devices: older versions do not show links.\n\nAndroid, this one time: the app has to be uninstalled and installed again, because earlier versions were signed with a different key each time. Before uninstalling, sync (Settings - Storage - Sync now, with Vault open), check that everything is on your other device, and make sure you know your master password. Later updates install over the app.\n\n- Links: connect notes, tasks, events, files, transactions, accounts and vault items; both sides show the link\n- Notes: type [[ to link a task, an event or a file\n- A 3D map of links: arrows show what refers to what\n- Android: updates download and install from the app\n- A reminder to make a backup\n- Sync: fixes for locked sections",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.19/Coppice3Setup-0.1.19.exe",
-    "sha256": "832306eeec76395d0f5d475ce482b8f546b916169b4647d13e27e20c1cff1bb1",
-    "sig": "lmvvx2yiqVm5fPccpLH08yIXsv7EoxrBj48y8rzdUi6e5lU2pERkywxGrN0VTuGoSaoLWW5nWgzAhBcIVoDzCA=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.20/Coppice3Setup-0.1.20.exe",
+    "sha256": "0c7280e912298f665cff8aec56946a4237614c3ed113b61b142c43fe96b75d88",
+    "sig": "udnqzIwc6XB58a4op1jqkByytKQLAeHTeMztYUkwvBflkYMSLIfTzdl4vRmxj8986natYJA9g3HmamKTpDmZCQ=="
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.19/coppice3-0.1.19.apk",
-    "sha256": "16f49b99ed316f73467ab206eda6323ad3b8397f005eeb95e3f071982a2a4b72",
-    "sig": "y+yjmVRcBlADIJt4t1Gii5aveW61s/AgaiOzShDP2orFjbLaJu+pRxRiYZG5yHVxwSMCAe5ECNPKcVX5ubXhDQ=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.20/coppice3-0.1.20.apk",
+    "sha256": "446532968ebb227dd8b0d76d8cfbbafb91808565c2fb6237c451457e09ef3bba",
+    "sig": "1XvvhP0qLxdwyRoWPFQ3/X14X7owM4fT/blvyGbeYYKDiZMOOt+cPjH8HmUb4P/wsNmU2CTgoZbyB4IxCtlmBQ=="
   }
 }
