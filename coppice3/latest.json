@@ -1,14 +1,14 @@
 {
-  "version": "0.1.17+18",
-  "notes": "Words: 1000 common English words to learn, with voice.\n\n- A card on Today, on the PC and the phone: the word, then its translation, an example and the sound\n- Again, Good and Easy decide when the word comes back; ten new words a day, 5 to 30 in the settings\n- Words section: progress, days in a row, search in English and Russian, your own words\n- The sound works offline. Voice: elevenlabs.io; your own words use the voice of the device",
+  "version": "0.1.18+19",
+  "notes": "Words: cleaner sound.\n\n- The noise after the word is gone in all 1000 recordings\n- About 300 words are recorded again: less hum, a steadier voice\n- \"earth\" is slower and easier to hear",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.17/Coppice3Setup-0.1.17.exe",
-    "sha256": "dd28d042d6cac0af84b0c5b2ff90982b66ef1d1c989a37c3cf9936ad5fab50c1",
-    "sig": "E+AQmooI1xtUg/QEhxgOmuS/nsMy96nOLQzeG7cz1VZT94+kn3nVQ9iBlGZufY8NyG1c0MUPF9YaE1ygiAPLAw=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.18/Coppice3Setup-0.1.18.exe",
+    "sha256": "f308e95dfdceaffa77dc9c0f885f02b4d4b9f32742ea31883645b8600b3b240f",
+    "sig": "cs7GwL8S9K0ESuzdFcqKscrdtX4CdEKzyLrwqocaoSqNKsi+G3s1hIyqB3qONmGKM6JJsNymxnc7SisVA1nTDA=="
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.17/coppice3-0.1.17.apk",
-    "sha256": "082df97f9e5a2e4ce2ff6e9e88a93166decd37417973e8d5f078733151130616",
-    "sig": "KOQ47sqF9gJvu9+8gvAFG/VFOVrqU5Ga5tU7/1D7BNlyEYD9WILnPxtIvHbd33f4GCw8WQIEqvtKbdrAD7LHAw=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.18/coppice3-0.1.18.apk",
+    "sha256": "548bc4ec6695f8dabccb6b86e415eeb8a242faa6cb5b9c1d4e3462966e1935c6",
+    "sig": "Uo3pB6YLAJcW1q6DL0Fw8FKaAuBi57OsAplsTNLmT9TXbh0xhbQw/FfVpElttZso1GQhvU6wjfZsaaxaBu8qDQ=="
   }
 }

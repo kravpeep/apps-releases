@@ -1,12 +1,12 @@
 # Coppice 3
 
-Latest version: **0.1.17**
+Latest version: **0.1.18**
 
-- Windows: [Coppice3Setup-0.1.17.exe](https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.17/Coppice3Setup-0.1.17.exe)
-- Android: [coppice3-0.1.17.apk](https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.17/coppice3-0.1.17.apk)
+- Windows: [Coppice3Setup-0.1.18.exe](https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.18/Coppice3Setup-0.1.18.exe)
+- Android: [coppice3-0.1.18.apk](https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.18/coppice3-0.1.18.apk)
 
 Coppice checks for updates itself and installs them.
 
 SHA-256:
-- `dd28d042d6cac0af84b0c5b2ff90982b66ef1d1c989a37c3cf9936ad5fab50c1`  Coppice3Setup-0.1.17.exe
-- `082df97f9e5a2e4ce2ff6e9e88a93166decd37417973e8d5f078733151130616`  coppice3-0.1.17.apk
+- `f308e95dfdceaffa77dc9c0f885f02b4d4b9f32742ea31883645b8600b3b240f`  Coppice3Setup-0.1.18.exe
+- `548bc4ec6695f8dabccb6b86e415eeb8a242faa6cb5b9c1d4e3462966e1935c6`  coppice3-0.1.18.apk
