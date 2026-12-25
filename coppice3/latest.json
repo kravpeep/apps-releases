@@ -1,14 +1,14 @@
 {
-  "version": "0.1.18+19",
-  "notes": "Words: cleaner sound.\n\n- The noise after the word is gone in all 1000 recordings\n- About 300 words are recorded again: less hum, a steadier voice\n- \"earth\" is slower and easier to hear",
+  "version": "0.1.19+20",
+  "notes": "Backup, trash and faster sign-in. Update all your devices: older versions do not know about the trash.\n\n- Backup: all sections in one encrypted file, and restore from it\n- Recently deleted: everything stays for 30 days and can be brought back\n- Unlock with Windows Hello or a fingerprint (Android 11+), next to the PIN\n- Notifications open their task or event; \"Done\" and \"In an hour\" buttons\n- Daily reminders for words and habits\n- Phone: Files and Words are higher on Today, choose your own bottom menu, one row of tabs in Finance\n- Android: a home screen widget and icon shortcuts for an expense, a task and a note\n- Words: listening and typing modes\n- Updates are checked once a day\n- Sync: fixed edits that could be lost or not sent while syncing",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.18/Coppice3Setup-0.1.18.exe",
-    "sha256": "f308e95dfdceaffa77dc9c0f885f02b4d4b9f32742ea31883645b8600b3b240f",
-    "sig": "cs7GwL8S9K0ESuzdFcqKscrdtX4CdEKzyLrwqocaoSqNKsi+G3s1hIyqB3qONmGKM6JJsNymxnc7SisVA1nTDA=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.19/Coppice3Setup-0.1.19.exe",
+    "sha256": "832306eeec76395d0f5d475ce482b8f546b916169b4647d13e27e20c1cff1bb1",
+    "sig": "lmvvx2yiqVm5fPccpLH08yIXsv7EoxrBj48y8rzdUi6e5lU2pERkywxGrN0VTuGoSaoLWW5nWgzAhBcIVoDzCA=="
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.18/coppice3-0.1.18.apk",
-    "sha256": "548bc4ec6695f8dabccb6b86e415eeb8a242faa6cb5b9c1d4e3462966e1935c6",
-    "sig": "Uo3pB6YLAJcW1q6DL0Fw8FKaAuBi57OsAplsTNLmT9TXbh0xhbQw/FfVpElttZso1GQhvU6wjfZsaaxaBu8qDQ=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.19/coppice3-0.1.19.apk",
+    "sha256": "16f49b99ed316f73467ab206eda6323ad3b8397f005eeb95e3f071982a2a4b72",
+    "sig": "y+yjmVRcBlADIJt4t1Gii5aveW61s/AgaiOzShDP2orFjbLaJu+pRxRiYZG5yHVxwSMCAe5ECNPKcVX5ubXhDQ=="
   }
 }
