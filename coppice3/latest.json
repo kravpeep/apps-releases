@@ -1,14 +1,14 @@
 {
-  "version": "0.1.20+21",
-  "notes": "Links between records, and Android updates without uninstalling. Update all your devices: older versions do not show links.\n\nAndroid, this one time: the app has to be uninstalled and installed again, because earlier versions were signed with a different key each time. Before uninstalling, sync (Settings - Storage - Sync now, with Vault open), check that everything is on your other device, and make sure you know your master password. Later updates install over the app.\n\n- Links: connect notes, tasks, events, files, transactions, accounts and vault items; both sides show the link\n- Notes: type [[ to link a task, an event or a file\n- A 3D map of links: arrows show what refers to what\n- Android: updates download and install from the app\n- A reminder to make a backup\n- Sync: fixes for locked sections",
+  "version": "0.1.21+22",
+  "notes": "Medicine courses and ready folders for notes. Update all your devices: older versions do not show medicine.\n\n- Tasks: a Medicine list with start and end dates, up to 6 doses a day at your own times, a tick for each dose\n- Medicine shows on Today and reminds you until the last day\n- Notes: Inbox, Projects, Knowledge and Journal are always there; your own Journal folder becomes the built-in one with everything in it\n- Notes: move an open note to a folder; a Knowledge template",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.20/Coppice3Setup-0.1.20.exe",
-    "sha256": "0c7280e912298f665cff8aec56946a4237614c3ed113b61b142c43fe96b75d88",
-    "sig": "udnqzIwc6XB58a4op1jqkByytKQLAeHTeMztYUkwvBflkYMSLIfTzdl4vRmxj8986natYJA9g3HmamKTpDmZCQ=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.21/Coppice3Setup-0.1.21.exe",
+    "sha256": "b435d695866f64a598a38b1865ec9417d522a76a804a20370bd8a42a61c59d2b",
+    "sig": "CayJLnXRjC/czQkgakEiX6HyQgVUrkILEgA47aNmxnWt3dno3vIjxUH0V2lZiAfcqn7sY1RPquxD8vo56LJcAw=="
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.20/coppice3-0.1.20.apk",
-    "sha256": "446532968ebb227dd8b0d76d8cfbbafb91808565c2fb6237c451457e09ef3bba",
-    "sig": "1XvvhP0qLxdwyRoWPFQ3/X14X7owM4fT/blvyGbeYYKDiZMOOt+cPjH8HmUb4P/wsNmU2CTgoZbyB4IxCtlmBQ=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.21/coppice3-0.1.21.apk",
+    "sha256": "3a56cb6688064aa4fb3e4c7b47e8144d1b7c33e0afb8fe091779705de3e538df",
+    "sig": "LjdLiDbWb5eZyn15pHykO427MCtM+iSZseFAPscoGVpphtGNMWyZiF6PzXSD6SQ8G+ZK+aCG+xKnGDgpNWXpDw=="
   }
 }
