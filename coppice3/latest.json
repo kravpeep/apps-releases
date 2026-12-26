@@ -1,14 +1,14 @@
 {
-  "version": "0.1.21+22",
-  "notes": "Medicine courses and ready folders for notes. Update all your devices: older versions do not show medicine.\n\n- Tasks: a Medicine list with start and end dates, up to 6 doses a day at your own times, a tick for each dose\n- Medicine shows on Today and reminds you until the last day\n- Notes: Inbox, Projects, Knowledge and Journal are always there; your own Journal folder becomes the built-in one with everything in it\n- Notes: move an open note to a folder; a Knowledge template",
+  "version": "0.1.22+23",
+  "notes": "See missed days, and keep files and history in tasks. Update all your devices: older versions do not show task files and history.\n\n- Medicine: each day on the card shows whether all, some or none of the doses were taken; tap a past day to fix it\n- Tasks: add photos and files (Ctrl V works on Windows)\n- Tasks: history shows when a task was created, moved and done, and every day a repeating task was done\n- Tasks: mark a past day as done",
   "windows": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.21/Coppice3Setup-0.1.21.exe",
-    "sha256": "b435d695866f64a598a38b1865ec9417d522a76a804a20370bd8a42a61c59d2b",
-    "sig": "CayJLnXRjC/czQkgakEiX6HyQgVUrkILEgA47aNmxnWt3dno3vIjxUH0V2lZiAfcqn7sY1RPquxD8vo56LJcAw=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.22/Coppice3Setup-0.1.22.exe",
+    "sha256": "39b35cf98a6e996a512464d4ae59f2d57f92e8dff5fe3b2d392166256919bd1d",
+    "sig": "vE0O9b68uFlzxOdrBBgfK+RwxD8rO21U8B0q/rX2bJo9jHOmlcsd7XD7/1yxMQyHqbRRhrP/l1XZg1Ctkd/BDg=="
   },
   "android": {
-    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.21/coppice3-0.1.21.apk",
-    "sha256": "3a56cb6688064aa4fb3e4c7b47e8144d1b7c33e0afb8fe091779705de3e538df",
-    "sig": "LjdLiDbWb5eZyn15pHykO427MCtM+iSZseFAPscoGVpphtGNMWyZiF6PzXSD6SQ8G+ZK+aCG+xKnGDgpNWXpDw=="
+    "url": "https://github.com/kravpeep/apps-releases/releases/download/coppice3-v0.1.22/coppice3-0.1.22.apk",
+    "sha256": "0217378890c35454f98f049fbf39b10c9f90077fd075a807cec9b9c1f32cc03f",
+    "sig": "uGXzGdicKDrtn7jp8EyAtvhYioVP6sOm7aEf8kawLjxDEOfqemybQiIvONbw/ngHQCBzwxmP9K5CwoEGyZCIDg=="
   }
 }
